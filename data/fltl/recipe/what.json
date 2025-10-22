@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "#c:stones",
+  "base": "#minecraft:planks",
+  "addition": "#minecraft:sand",
+  "result": {
+    "id": "minecraft:diamond_sword"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "experience": 1,
+  "cookingtime": 1,
+  "ingredient": "minecraft:oak_planks",
+  "result": {
+    "id": "minecraft:stone"
+  }
+}

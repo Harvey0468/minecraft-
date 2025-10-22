@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "experience": 100,
+  "cookingtime": 1,
+  "ingredient": "minecraft:iron_ingot",
+  "result": {
+    "id": "minecraft:stone"
+  }
+}
